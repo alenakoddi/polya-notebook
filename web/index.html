@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Поля — блокнот для Notion</title><link rel="stylesheet" href="/style.css"><script defer src="/app.js"></script>
+</head>
+<body>
+<main class="studio" id="studio">
+<header class="top"><div><div class="eyebrow">БЛОКНОТ ДЛЯ NOTION</div><h1>Поля<span>.</span></h1></div><div class="topright"><small id="status" role="status">Загрузка…</small><a id="expand" class="btn" target="_blank" rel="noopener" aria-label="Открыть отдельно" title="Открыть отдельно">↗</a><button id="full" title="Развернуть" aria-label="Развернуть">⛶</button></div></header>
+<section class="controls" aria-label="Инструменты">
+<div id="tools" class="tools" role="group" aria-label="Рисование"></div>
+<details id="settings"><summary title="Настройки" aria-label="Настройки">⚙</summary><div class="popover"><b>Панель инструментов</b><div id="custom"></div><hr><label><input id="penOnly" type="checkbox"> Рисовать только стилусом</label><label>Цвет <input id="color" type="color" value="#233931"></label><label>Размер <input id="width" type="range" min="1" max="35" value="4"></label><hr><button id="backup">Скачать копию</button><button id="newbook">Новый блокнот ↗</button></div></details>
+</section>
+<div class="sheetwrap"><div class="sheet" id="sheet"><div class="rings" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="paperhead" aria-hidden="true">ПОЛЯ / ЛИСТ <span id="folio">01</span></div><canvas width="700" height="910" id="canvas" aria-label="Лист для рисования"></canvas></div></div>
+<footer class="nav"><button id="prev" aria-label="Предыдущая страница" title="Предыдущая страница">←</button><form id="jump"><label for="page">Лист</label> <input id="page" type="number" min="1" max="9007199254740991" step="1" value="1" aria-label="Номер листа"></form><button id="next" aria-label="Следующая страница" title="Следующая страница">→</button></footer>
+</main>
+</body></html>
